@@ -35,11 +35,11 @@ Le projet suit le cycle de vie CRISP-DM découpé en scripts modulaires :
 4. Synthèse Stratégique (`reports/rapport_decisionnel.Rmd`)
 
 Ce rapport RMarkdown constitue le livrable final d'aide à la décision. Il automatise la traduction des métriques complexes en indicateurs métier actionnables :
-    
-    - Storytelling : Synthèse visuelle de la performance (AUC) et de la qualité des données (gestion des "Unknown").
-    - Justification du seuil : Visualisation de la densité des scores et zoom sur la zone de probabilité (62-69%) pour justifier le seuil proactif de 64%.
-    - Analyse de contribution : Identification graphique des leviers majeurs de rétention (Âge, Vélocité financière).
-    - Impact business : Projection du ROI mensuel basée sur le volume de clients ciblés et le panier moyen.
+
+  - Storytelling : Synthèse visuelle de la performance (AUC) et de la qualité des données (gestion des "Unknown").
+  - Justification du seuil : Visualisation de la densité des scores et zoom sur la zone de probabilité (62-69%) pour justifier le seuil proactif de 64%.
+  - Analyse de contribution : Identification graphique des leviers majeurs de rétention (Âge, Vélocité financière).
+  - Impact business : Projection du ROI mensuel basée sur le volume de clients ciblés et le panier moyen.
     
 # Modélisation et optimisation
 
