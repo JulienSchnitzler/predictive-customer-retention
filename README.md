@@ -39,7 +39,7 @@ Ce rapport RMarkdown constitue le livrable final d'aide à la décision. Il auto
     - Storytelling : Synthèse visuelle de la performance (AUC) et de la qualité des données (gestion des "Unknown").
     - Justification du seuil : Visualisation de la densité des scores et zoom sur la zone de probabilité (62-69%) pour justifier le seuil proactif de 64%.
     - Analyse de contribution : Identification graphique des leviers majeurs de rétention (Âge, Vélocité financière).
-    . Impact business : Projection du ROI mensuel basée sur le volume de clients ciblés et le panier moyen.
+    - Impact business : Projection du ROI mensuel basée sur le volume de clients ciblés et le panier moyen.
     
 # Modélisation et optimisation
 
@@ -80,10 +80,8 @@ python -m venv .venv
 # activer l'environnement
 # Sur Linux/Mac :
 source .venv/bin/activate
-
 # Sur Windows :
 .venv\Scripts\activate
-
 
 # Installer les dépendances
 pip install -r app/streamlit_app/requirements.txt
@@ -95,7 +93,7 @@ streamlit run app/streamlit_app/app.py
 # Structure du projet
 
 ```bash
-projet_churn
+predictive-customer-retention
 ├── data/
 │   ├── raw/                # Données brutes (customers, transactions, etc.)
 │   └── processed/          # Exports du pipeline (dataset_clean, scores, model_card)
@@ -115,7 +113,7 @@ projet_churn
 ├── docs/
 │   └── sujet_projet_churn.html # Consignes apprenants
 ├── README.md
-└── projet_churn.Rproj
+└── predictive-customer-retention.Rproj
 ```
 
 # Résultats et Décisions
