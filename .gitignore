@@ -1,0 +1,13 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+data/processed/*
+*.html
+.venv/
+app/streamlit_app/.venv/
+__pycache__/
+*.log
+.DS_Store
+session_info.txt
